@@ -5,7 +5,7 @@
 <link>https://www.energystorage-journal.com/zh/issues/</link>
 <description>《储能科学与技术》最新在线发布文章（标题、作者、摘要、DOI），由站点 sitemap 与文章页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 18:21:26 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:01:07 +0800</lastBuildDate>
 <ttl>360</ttl>
 <generator>energystorage-rss</generator>
 <item>
@@ -284,59 +284,39 @@
 <category>10.19799/j.cnki.2095-4239.2026.0675</category>
 </item>
 <item>
-<title>双馈变速抽水蓄能机组动态建模及典型工况运行特性分析</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0535/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0535/</guid>
-<description>双馈变速抽水蓄能机组是新型电力系统中的关键柔性支撑设备。传统小扰动线性化模型适用于稳态附近的局部动态分析，但对大范围工况变化过程中水力暂态、非线性耗散及水-机-电多时间尺度耦合过程的刻画能力有限。针对该问题，本研究建立双馈变速抽水蓄能机组动态模型，并对其典型工况运行特性进行仿真分析。首先，综合考虑引水管道水流惯性与刚性水锤效应、水泵水轮机动态特性及交流励磁暂态过程，建立机组水-机-电暂态耦合模型。其次，基于端口受控哈密顿（port-controlled Hamiltonian，PCH）理论对引水系统水力子系统进行能量结构重构，并引入Bregman散度构造移位Lyapunov函数，分析该水力子系统在给定运行域内相对于非零流量平衡点的渐近稳定性。在此基础上，进一步分析水流惯性时间常数对能量衰减和机械转矩暂态响应的影响，建立归一化综合评价方法，并在基准权重条件下分析其参数取值。最后，基于MATLAB/Simulink针对发电、抽水、多工况转换、功率阶跃扰动及深度电压跌落等场景开展仿真研究。结果表明，所建模型能够反映双馈变速抽蓄机组在不同运行方式和扰动条件下的水力、机械及电气暂态变化规律；在基准权重条件下确定的水流惯性时间常数可改善机械转矩暂态响应与稳态收敛性能，使机组在典型工况下表现出较好的功率跟踪、工况转换和暂态恢复能力，验证了所建模型及参数分析方法的有效性。
-
-作者：易海琼、张国毅、李一铮、叶荣、苗世洪 | DOI：10.19799/j.cnki.2095-4239.2026.0535 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>易海琼</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0535</category>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</guid>
+<description></description>
+<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
 </item>
 <item>
-<title>基于GARCH波动率分区的混合储能日前市场协同调度策略研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0409/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0409/</guid>
-<description>在高比例新能源并网背景下，日前市场电价波动幅度和频率显著增大，传统储能调度策略因难以有效响应电价的动态变化，易导致低波动时段无效充放电频繁、高波动时段响应不足，影响储能系统的经济性与运行寿命。针对上述问题，本工作提出一种基于广义自回归条件异方差（generalized autoregressive conditional heteroskedasticity，GARCH）波动率分区的混合储能日前市场协同调度策略。首先，对日前电价序列进行对数收益率处理，利用GARCH(1,1)-t模型提取条件波动率，并基于波动率分位点将调度时段划分为低、中、高三类波动状态；然后，将波动率分区结果作为外生市场状态信号，建立以混合储能系统综合收益最大化为目标的协同调度模型，在目标函数中考虑市场套利收益、电池寿命损耗成本、氢储能运行成本、荷电状态（state of charge，SOC）偏离惩罚和松弛变量惩罚，并设置电池储能、氢储能运行约束及分区功率分配约束；最后，基于PJM电力市场日前逐时电价数据开展算例分析，并与无分区市场套利、固定比例和分区固定比例等策略进行对比。结果表明，所提动态分区策略能够根据电价波动状态调整电池储能与氢储能的出力分工，在全年具有良好的适应性。与无分区市场套利方案相比，所提策略将电池吞吐量降低64.4%，SOC标准差降低36.6%，虽然全年市场收益由9479元降至6053元，但综合收益由798元提升至3406元，为对比策略中最高。结果表明，所提策略能够在市场收益、电池寿命损耗和运行稳定性之间取得较好平衡，可为电池-氢混合储能参与日前市场调度提供参考。
-
-作者：陈明艳、栗文义、张国东 | DOI：10.19799/j.cnki.2095-4239.2026.0409 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>陈明艳</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0409</category>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</guid>
+<description></description>
+<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
 </item>
 <item>
-<title>基于改进迟滞模型与可观测性自适应迭代CKF的储能电池SOC估计研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0632/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0632/</guid>
-<description>针对储能电池迟滞效应和电压平台导致荷电状态（SOC）估计精度下降的问题，本研究提出了一种基于改进Prandtl-Ishlinskii（PI）迟滞模型与可观测性自适应迭代容积卡尔曼滤波（OA-ICKF）的SOC估计方法。在模型方面，采用二次修正函数改进PI模型以描述开路电压的非对称迟滞特性。在算法方面，基于开路电压-SOC灵敏度和电压曲线斜率连续调整滤波器的SOC校正策略。同时引入迭代量测更新控制迭代收敛，提高了强非线性条件下的SOC估计精度。采用RegD动态工况数据和储能电站实际运行数据对所提出的方法进行验证。RegD工况下SOC估计的绝对误差维持在2%以内。在模型初始SOC与实际值存在40%偏差的情况下，最大绝对误差仅为2.06%。储能电站在0.5 C和0.25 C充电工况下，SOC估计的均方根误差分别为0.718%和0.594%。在连续两次充放电的运行工况下，SOC估计的平均绝对误差和均方根误差分别为1.79%和2.10%。消融实验结果显示，去除改进PI模型、OA机制与迭代量测更新中的一个或多个组件后，SOC估计精度显著下降，表明上述改进模块对SOC估计精度的提升均不可替代。本研究所提出的方法能够准确估计储能电池的SOC，为保证储能电站安全高效运行提供支撑。
-
-作者：李智超、屈治国 | DOI：10.19799/j.cnki.2095-4239.2026.0632 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>李智超</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0632</category>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
+<description></description>
+<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
 </item>
 <item>
-<title>多元储能驱动的太阳能冷热电联供系统能量-经济-环境协同优化研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0247/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0247/</guid>
-<description>针对低碳社区太阳能冷热电联供（CCHP）系统在负荷差异、多能耦合及储能协同方面存在的优化不足问题，本研究构建了一种多元储能驱动的双层协同优化方法。基于TRNSYS平台建立全年8760 h动态仿真模型，面向办公、商业、住宅与医院四类差异化建筑负荷特性，建立了设备容量配置与运行调度优化的双层框架，明确蓄热水箱、相变储热罐与蓄冰槽在不同季节与能流中的功能分工及调度优先级。在此基础上，引入归一化能量-经济-环境综合目标函数，实现多目标协同优化，并通过基准方案对比及电价敏感性分析验证方法有效性。与系统优化前相比，经双层协同优化后，光伏上网率由44%提升至46%，市政购电量降低2.4%；设备容量显著减小，其中采暖相变储热罐与蓄冰槽体积分别减小16.1%和28.7%；系统初投资降低19.8%，费用年值下降14.6%，碳排放降低3.0%。在统一储能配置条件下，相较于单层优化方案，双层协同优化使市政购电量、费用年值和碳排放进一步分别降低4.8%、2.1%和6.8%，综合目标函数值下降3.7%。电价敏感性分析表明，当峰谷价差扩大20%时系统经济性进一步提升，而在价差缩小10%条件下性能仅小幅波动，表明所提方法具有良好的鲁棒性与适应性。研究证实，多元储能系统与建筑差异化负荷的精准耦合可有效削减系统冗余容量、提升能源利用效率，双层协同优化机制能够在不显著改变外部能源输入的前提下，实现系统经济性与环境性的协同提升，为社区级太阳能CCHP系统的优化设计与工程应用提供了坚实的理论支撑与技术参考。
-
-作者：林建清、姚春宇、王刚、石黄霞、钟皓白、姜铁骝 | DOI：10.19799/j.cnki.2095-4239.2026.0247 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>林建清</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0247</category>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
+<description></description>
+<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
 </item>
 <item>
-<title>计及储能状态与设备运行友好性的风光储氢孤岛直流微电网优化调度</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0564/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0564/</guid>
-<description>针对风光储氢孤岛直流微电网中源荷波动、电氢储能耦合复杂及燃料电池、电解槽频繁启停等问题，本研究提出一种计及储能状态与设备运行友好性的优化调度策略。建立含光伏、风机、蓄电池、燃料电池、电解槽和储氢罐的调度模型，综合考虑功率平衡、设备运行边界、半连续运行、电氢互斥、蓄电池荷电状态（SOC）、储氢罐荷氢状态（SOH）及直流母线电压约束；在目标函数中引入运行维护成本、储能状态保持项和设备运行友好性项，以协调运行经济性、储能裕度和设备运行连续性。在模型预测控制（MPC）滚动优化框架下，采用赏金猎人优化算法（BHO）结合启发式约束修正策略，对预测时域内蓄电池、燃料电池和电解槽功率进行寻优，并与基于粒子群优化算法（PSO）的PSO-MPC进行对比。算例结果表明，BHO-MPC的24 h累计运行维护成本由175.90元降低至172.63元，降幅约为1.86%；储氢罐SOH波动幅度由14.29%降低至10.71%，期末SOH由53.77%提高至56.23%；燃料电池/电解槽完整启停周期总数由12次减少至8次，连续启停次数由6次减少至3次，蓄电池充放电切换次数由10次减少至8次；调度功率经底层控制执行后，直流母线电压始终处于安全运行范围内。结果表明，所提策略能够在保证系统安全运行的基础上，兼顾运行经济性、储能状态保持和设备运行友好性。
-
-作者：闫宏亮、李诗卓、高嘉洋、温曜谦 | DOI：10.19799/j.cnki.2095-4239.2026.0564 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>闫宏亮</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0564</category>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
+<description></description>
+<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
 </item>
 </channel>
 </rss>
