@@ -5,9 +5,42 @@
 <link>https://www.energystorage-journal.com/zh/issues/</link>
 <description>《储能科学与技术》最新在线发布文章（标题、作者、摘要、DOI），由站点 sitemap 与文章页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 06 Dec 2026 18:01:07 +0800</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 19:08:10 +0800</lastBuildDate>
 <ttl>360</ttl>
 <generator>energystorage-rss</generator>
+<item>
+<title>应急发电车用固态储氢技术研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
+<description>固态储氢装置是燃料电池的候选氢源之一，由于其安全性好、体积储氢密度高、提供的氢气纯度高，在某些特定环境（如应急发电车、潜艇）的应用中具有极强的竞争力。本论文针对氢能应急电源车的供氢需求，选用TiMn基AB2型金属氢化物，建立了固态储氢单元的等比例传热传质三维数值模型，实验验证了所建模型的准确性。以额定发电功率600 kW的燃料电池应急电源车为应用场景，利用该模型分析储氢单元外径对放氢性能的影响，并进行实验验证。模拟结果表明，在65℃循环水加热、放氢流量1600 SLM、放氢压力不低于1.35 MPa.G的工况条件下，合金质量与装填方式相同的储氢罐，外径由219 mm减至76 mm，持续放氢时间由2.60 h延长至3.57 h，有效放氢量由20.26 kg增至27.81 kg；外径低于127 mm时有效放氢量已满足设计要求，综合对比结构复杂度与换热面积，选定外径114mm的固态储氢单罐进行优化设计，对优化后27 kg固态储氢装置进行放氢实验测试，其在相同工况下持续放氢210 min，有效供氢量27.26 kg，其中1.6 MPa.G以上放出24.13 kg。
+
+作者：朴天高、杜岩平、李超然、朱珈慧、范亚南、韩辉、何斌 | DOI：10.19799/j.cnki.2095-4239.2026.0909 | 在线日期：2026-12-04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>朴天高</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0909</category>
+</item>
+<item>
+<title>考虑迟滞效应的LiFePO4电池扩展单粒子模型与多状态联合估计</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
+<description>磷酸铁锂电池具有宽电压平台和明显的迟滞效应，相同荷电状态下的开路电压会随充放电路径发生变化。传统单粒子模型采用单一开路电压关系，对内部动态状态演化及路径依赖特性的描述能力有限。针对上述问题，本文提出一种考虑迟滞效应的扩展单粒子模型及状态估计方法。首先，在传统单粒子模型基础上引入固相扩散降阶状态和液相浓度动态，以描述电池内部锂离子传输过程；进一步结合正极锂化和脱锂过程中的开路电势差异，引入迟滞状态变量表征充放电历史对正极开路电势的影响。随后，构建包含固相扩散状态和迟滞状态的六状态空间模型，并采用无迹卡尔曼滤波实现荷电状态及内部电化学状态的联合估计。在10℃、25℃和40℃动态工况下，对比分析考虑迟滞与不考虑迟滞模型的端电压预测和SOC估计性能。结果表明，引入迟滞后，模型在动态工况及静置弛豫阶段的端电压跟踪性能得到改善，零误差附近的概率峰值分别由0.05、0.07和0.11提高至0.26、0.37和0.39；对应SOC估计的平均绝对百分比误差分别降低至3.21%、3.01%和2.64%。此外，六状态扩展单粒子模型能够同步获得固相浓度、扩散状态和迟滞状态，其变化规律能够反映动态充放电及静置过程中电池内部固相扩散和迟滞演化特性。所提出方法提高了磷酸铁锂电池端电压和SOC估计性能，并实现了内部电化学状态的同步表征。
+
+作者：张斌睿、王桥、叶敏、王琨、杨涵宇、王军涛、孙朕 | DOI：10.19799/j.cnki.2095-4239.2026.0873 | 在线日期：2026-12-04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>张斌睿</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0873</category>
+</item>
+<item>
+<title>液态空气储能显热-潜热分段复合填充床储冷性能分析</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
+<description>液态空气储能系统释能过程释放的低温冷量可通过储冷单元回收，并用于下一循环空气预冷。储冷单元性能直接影响空气液化能耗和系统循环效率。传统显热填充床具有结构简单、循环稳定和宽温区连续储冷等优势，但其释冷量、有效释冷时间和压降之间存在权衡。相变材料（PCM）可在特定温区提供潜热缓冲，但单一PCM填充床性能受相变温区匹配程度、传热能力和泵功代价影响。针对上述问题，本文建立液态空气储能显热-潜热分段复合填充床模型，并对出口温度、释冷量、有效释冷时间和㶲效率进行分析。通过对比分析岩石、BCES-110、PCM-243、BCES-110-岩石两段结构和BCES-110-岩石-PCM-243三段结构，结果表明，在统一条件下，岩石单填料的释冷量、有效释冷时间和含理论泵功的㶲效率分别为471.88 GJ、490.45 min和93.37%，单一BCES-110和PCM-243均未表现出综合优势。两段结构比例BCES-110：岩石=0.40∶0.60的体积缩减潜力最大，为16.25%，对应床体体积缩减837.08 m³。三段结构中，BCES-110：岩石：PCM-243=0.40∶0.48∶0.12结构的释冷量和有效释冷时间最高，分别为470.95 GJ和487.30 min。与岩石单填料相比，该结构的有效释冷量仅减少0.93 GJ，有效释冷时间仅缩短3.15 min，同时具有11.37%的几何体积缩减潜力。结果显示，合理配置不同温区的储冷材料可兼顾较高的有效供冷水平与潜在减容空间。
+
+作者：高飞、张子澳、常冰、王星宇、Sergi Dosta、张欣、折晓会 | DOI：10.19799/j.cnki.2095-4239.2026.0791 | 在线日期：2026-12-02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>高飞</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0791</category>
+</item>
 <item>
 <title>金属氢化物储氢反应器三维仿真及其等效电路快速预测模型</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</link>
@@ -288,35 +321,14 @@
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</guid>
 <description></description>
-<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
+<pubDate>Mon, 07 Dec 2026 19:08:10 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</guid>
 <description></description>
-<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
-</item>
-<item>
-<title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
-<description></description>
-<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
-</item>
-<item>
-<title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
-<description></description>
-<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
-</item>
-<item>
-<title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
-<description></description>
-<pubDate>Sun, 06 Dec 2026 18:01:07 +0800</pubDate>
+<pubDate>Mon, 07 Dec 2026 19:08:10 +0800</pubDate>
 </item>
 </channel>
 </rss>
