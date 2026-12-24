@@ -5,7 +5,7 @@
 <link>https://www.energystorage-journal.com/zh/issues/</link>
 <description>《储能科学与技术》最新在线发布文章（标题、作者、摘要、DOI），由站点 sitemap 与文章页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:27:43 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:26:48 +0800</lastBuildDate>
 <ttl>360</ttl>
 <generator>energystorage-rss</generator>
 <item>
@@ -185,150 +185,102 @@
 <category>10.19799/j.cnki.2095-4239.2026.0921</category>
 </item>
 <item>
-<title>基于TIMES-VEDA的中国多类型储能发展路径与系统价值研究</title>
+<title>（无标题）</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0866/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0866/</guid>
-<description>面向“双碳”目标和“十五五”时期新型电力系统建设需求，本文以多类型储能的技术竞争、空间配置和系统价值为研究对象，基于TIMES-VEDA框架构建中国六区域电力系统与储能协同优化模型，综合考虑区域负荷、风光逐时出力、碳约束、跨区输电、技术成本和灵活性需求，测算2026-2060年我国多类型储能配置及其与电源结构的协同演化。结果表明，风光发电占比由27.0%提高至73.43%，新型储能占储能总装机的比例由69.5%提高至84.0%，全国新型储能功率装机由167.0 GW增至1186.7 GW，华北和西北成为主要配置区域。压缩空气储能占新型储能的比例由1.8%提高至32.0%，抽水蓄能则继续承担成熟的大容量调峰、备用和系统支撑功能。敏感性分析表明，4小时锂离子电池更适合日内调节，继续延长时长后，压缩空气等长时储能的竞争优势提高。技术成本变化会调整各类储能占比，但不改变多时间尺度、多技术协同发展的总体趋势。全国平均度电成本由0.455元/kWh降至0.334元/kWh，边际供电成本由0.505元/kWh降至0.405元/kWh，考虑储能平滑作用后进一步降至0.388元/kWh。同期储能综合价值由0.29元/kWh提高至0.81元/kWh，价值来源由能量转移逐步扩展至辅助服务、容量支撑和新能源消纳。研究结果可为我国多类型储能协同配置和中长期能源政策制定提供参考。
-
-作者：沈昊天、徐玉杰、周学志、刘猛、朱轶林、陈海生 | DOI：10.19799/j.cnki.2095-4239.2026.0866 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>沈昊天</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0866</category>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
 </item>
 <item>
-<title>考虑共享源储与电热耦合的油气区多井场协同优化配置方法</title>
+<title>（无标题）</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0926/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0926/</guid>
-<description>油气区各井场光伏建设条件差异较大，部分井场无法就地配置光伏，且光伏出力与生产电负荷、洗井热负荷存在时序不匹配，制约了光伏电能的充分利用。为此，提出一种考虑共享源储与电热耦合的油气区多井场源储容量规划-运行联合优化方法。首先，构建了公共直流母线的多井场协同供能架构，将各井场与共享光伏、共享电储能及洗井供热点互联，使不具备光伏建设条件的井场能够获取共享光伏电能，并通过共享电储能将光伏富余电能转移至出力不足时段，同时利用电加热器与热储能在满足洗井用热需求下实现跨时段调节。其次，建立源储容量规划-运行双层优化模型；上层以年化综合成本最小为目标，联合优化共享光伏、共享与本地电储能、热储能的容量及电加热器额定功率；下层在给定容量方案下，以多典型日运行成本最小为目标，建立电热协同调度的混合整数线性规划模型，并将运行成本反馈至上层，通过两层迭代获得优化配置方案。算例分析表明，所提方法通过为无光伏井场提供绿电及电、热能的跨时段调节，提高了油气区光伏利用率，降低了系统年化综合成本。
-
-作者：王守相、刘孟旸、赵倩宇、郭陆阳、刘朝蓬、宋济民 | DOI：10.19799/j.cnki.2095-4239.2026.0926 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>王守相</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0926</category>
-</item>
-<item>
-<title>应急发电车用固态储氢技术研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
-<description>固态储氢装置是燃料电池的候选氢源之一，由于其安全性好、体积储氢密度高、提供的氢气纯度高，在某些特定环境（如应急发电车、潜艇）的应用中具有极强的竞争力。本论文针对氢能应急电源车的供氢需求，选用TiMn基AB2型金属氢化物，建立了固态储氢单元的等比例传热传质三维数值模型，实验验证了所建模型的准确性。以额定发电功率600 kW的燃料电池应急电源车为应用场景，利用该模型分析储氢单元外径对放氢性能的影响，并进行实验验证。模拟结果表明，在65℃循环水加热、放氢流量1600 SLM、放氢压力不低于1.35 MPa.G的工况条件下，合金质量与装填方式相同的储氢罐，外径由219 mm减至76 mm，持续放氢时间由2.60 h延长至3.57 h，有效放氢量由20.26 kg增至27.81 kg；外径低于127 mm时有效放氢量已满足设计要求，综合对比结构复杂度与换热面积，选定外径114mm的固态储氢单罐进行优化设计，对优化后27 kg固态储氢装置进行放氢实验测试，其在相同工况下持续放氢210 min，有效供氢量27.26 kg，其中1.6 MPa.G以上放出24.13 kg。
-
-作者：朴天高、杜岩平、李超然、朱珈慧、范亚南、韩辉、何斌 | DOI：10.19799/j.cnki.2095-4239.2026.0909 | 在线日期：2026-12-04</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>朴天高</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0909</category>
-</item>
-<item>
-<title>考虑迟滞效应的LiFePO4电池扩展单粒子模型与多状态联合估计</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
-<description>磷酸铁锂电池具有宽电压平台和明显的迟滞效应，相同荷电状态下的开路电压会随充放电路径发生变化。传统单粒子模型采用单一开路电压关系，对内部动态状态演化及路径依赖特性的描述能力有限。针对上述问题，本文提出一种考虑迟滞效应的扩展单粒子模型及状态估计方法。首先，在传统单粒子模型基础上引入固相扩散降阶状态和液相浓度动态，以描述电池内部锂离子传输过程；进一步结合正极锂化和脱锂过程中的开路电势差异，引入迟滞状态变量表征充放电历史对正极开路电势的影响。随后，构建包含固相扩散状态和迟滞状态的六状态空间模型，并采用无迹卡尔曼滤波实现荷电状态及内部电化学状态的联合估计。在10℃、25℃和40℃动态工况下，对比分析考虑迟滞与不考虑迟滞模型的端电压预测和SOC估计性能。结果表明，引入迟滞后，模型在动态工况及静置弛豫阶段的端电压跟踪性能得到改善，零误差附近的概率峰值分别由0.05、0.07和0.11提高至0.26、0.37和0.39；对应SOC估计的平均绝对百分比误差分别降低至3.21%、3.01%和2.64%。此外，六状态扩展单粒子模型能够同步获得固相浓度、扩散状态和迟滞状态，其变化规律能够反映动态充放电及静置过程中电池内部固相扩散和迟滞演化特性。所提出方法提高了磷酸铁锂电池端电压和SOC估计性能，并实现了内部电化学状态的同步表征。
-
-作者：张斌睿、王桥、叶敏、王琨、杨涵宇、王军涛、孙朕 | DOI：10.19799/j.cnki.2095-4239.2026.0873 | 在线日期：2026-12-04</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>张斌睿</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0873</category>
-</item>
-<item>
-<title>液态空气储能显热-潜热分段复合填充床储冷性能分析</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
-<description>液态空气储能系统释能过程释放的低温冷量可通过储冷单元回收，并用于下一循环空气预冷。储冷单元性能直接影响空气液化能耗和系统循环效率。传统显热填充床具有结构简单、循环稳定和宽温区连续储冷等优势，但其释冷量、有效释冷时间和压降之间存在权衡。相变材料（PCM）可在特定温区提供潜热缓冲，但单一PCM填充床性能受相变温区匹配程度、传热能力和泵功代价影响。针对上述问题，本文建立液态空气储能显热-潜热分段复合填充床模型，并对出口温度、释冷量、有效释冷时间和㶲效率进行分析。通过对比分析岩石、BCES-110、PCM-243、BCES-110-岩石两段结构和BCES-110-岩石-PCM-243三段结构，结果表明，在统一条件下，岩石单填料的释冷量、有效释冷时间和含理论泵功的㶲效率分别为471.88 GJ、490.45 min和93.37%，单一BCES-110和PCM-243均未表现出综合优势。两段结构比例BCES-110：岩石=0.40∶0.60的体积缩减潜力最大，为16.25%，对应床体体积缩减837.08 m³。三段结构中，BCES-110：岩石：PCM-243=0.40∶0.48∶0.12结构的释冷量和有效释冷时间最高，分别为470.95 GJ和487.30 min。与岩石单填料相比，该结构的有效释冷量仅减少0.93 GJ，有效释冷时间仅缩短3.15 min，同时具有11.37%的几何体积缩减潜力。结果显示，合理配置不同温区的储冷材料可兼顾较高的有效供冷水平与潜在减容空间。
-
-作者：高飞、张子澳、常冰、王星宇、Sergi Dosta、张欣、折晓会 | DOI：10.19799/j.cnki.2095-4239.2026.0791 | 在线日期：2026-12-02</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>高飞</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0791</category>
-</item>
-<item>
-<title>金属氢化物储氢反应器三维仿真及其等效电路快速预测模型</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</guid>
-<description>以储氢量0.6 kg的外部水套式金属氢化物储氢反应装置反应器为对象，建立了储氢器的三维计算流体力学（CFD）模型并进行了有效性验证。在此基础上，基于集总参数法构建轴向5层、径向3区的储氢反应器等效电路（RC）快速预测模型，等效电路模型参数由反应器几何、材料物性计算或CFD单一基准工况直接标定，无需经验修正，研究充氢压力和冷却水温度对充氢性能的影响规律。结果表明：充氢压力从2 MPa升至8 MPa时，反应达到90%吸氢容量的时间（t90）缩短65%，提高充氢压力可显著加快吸氢反应；降低冷却水温度可增大换热温差、加快反应后期的床层散热，从而缩短吸氢时间，但冷却水温在5到25℃范围内影响幅度有限，由25℃降至5℃时t90缩短14.5%，反应初期床层峰值温度差异小于3 K，表明工程应用中冷却水温度宜作为辅助优化参数，充氢压力才是决定吸氢性能的主要因素。RC模型预测的床层温度、反应分数及t90与CFD结果趋势一致，平均相对误差小于5%；单工况计算时间由6至10 min缩短到秒级，加速比达374至627倍，可为储氢系统的快速设计与控制策略优化提供高效工具。
-
-作者：代克顺、李寒煜、石立军、皇剑、杨永平 | DOI：10.19799/j.cnki.2095-4239.2026.0774 | 在线日期：2026-11-27</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>代克顺</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0774</category>
-</item>
-<item>
-<title>基于Stacking集成学习的构网型储能全生命周期价值评估</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</guid>
-<description>构网型储能被视为新型电力系统的“稳定器”，其价值体现在提高电网稳定性、增加新能源消纳与减少碳排放等多方面。本研究提出一种基于Stacking集成学习的构网型储能全生命周期价值评估框架。首先，从技术、经济、社会和环境四个维度界定价值边界，明确各维度指标的量化机理及货币化折算路径；其次，依据各维度数据特征分别构建XGBoost、双层LSTM、LightGBM和单层LSTM子模型，并引入SHAP方法开展特征筛选与作用机理归因；进一步构建两层Stacking集成框架，以四维子模型输出及场景特征作为元特征，利用XGBoost元学习器刻画四维价值之间的非线性协同关系。最后，以新疆克州300 MW/1200 MWh构网型独立储能示范项目开展实证评估。结果表明，Stacking模型的R2为0.9808±0.0007，优于线性加权、随机森林和单一XGBoost模型；维度缺失与SHAP分析进一步表明，技术、经济、社会和环境价值均具有有效信息增量，其中经济价值与技术价值是综合价值变化的主要驱动因素。研究表明，基于Stacking集成学习的四维融合方法能够较好地表征构网型储能全生命周期综合价值，为项目投资布局、运行优化及市场补偿机制设计提供量化依据。
-
-作者：张欢、李佳乐、杭烨、蒋建立 | DOI：10.19799/j.cnki.2095-4239.2026.0532 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>张欢</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0532</category>
-</item>
-<item>
-<title>面向沙戈荒新能源大基地的煤电灵活性改造与储能协同配置</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</guid>
-<description>针对高比例风光外送场景中净负荷存在多时间尺度灵活性需求，且单一调节资源难以兼顾响应速度、调节功率与持续时间的问题，本研究提出一种煤电灵活性改造与混合储能协同配置方法。首先，采用加权多尺度形态滤波（WMMF）方法将净负荷分解为短时、中时和长时分量，并分别以爬坡速率、功率幅值和调节电量量化各时间尺度下的调节压力；其次，构建计及低负荷运行区间、深度调峰持续时间、爬坡能力衰减及附加运行成本的煤电灵活性改造模型，并建立未改造煤电、煤电灵活性改造、功率响应型储能（PE）和日内能量调节型储能（IE）协同容量优化模型。最后，以新疆某风电装机容量为7000 MW、光伏装机容量为3000 MW的新能源大基地为例，设置不同资源组合方案进行对比分析。算例表明：净负荷最大上、下爬坡速率分别为1872.3 MW/min和1966.5 MW/min，中时峰谷差为4618.3 MW，长时正、负向调节电量分别为402.64万MWh/a和274.26万MWh/a，说明基地存在多尺度调节需求。4种资源组合的对比结果表明，煤电灵活性改造与PE、IE协同配置方案能够较好兼顾弃电率、系统成本、供电可靠性和多尺度调节压力改善效果，综合性能最优。研究结果表明，PE、灵活性改造煤电和IE分别承担短时快速响应、中时持续调节和长时能量搬移任务，三者协同能有效提升新能源消纳水平与多时间尺度调节能力。
-
-作者：杨怡林、樊艳芳、侯俊杰、潘王杰 | DOI：10.19799/j.cnki.2095-4239.2026.0654 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>杨怡林</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0654</category>
-</item>
-<item>
-<title>锂电池百篇论文点评（2026.8.1—2026.9.30）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</guid>
-<description>本文是一篇近两个月的锂电池文献评述，以“lithium”和“batter*”为关键词检索了Web of Science从2026年8月1日—2026年9月30日上线的锂电池研究论文，共有5521篇，选择其中100篇加以评论。层状正极材料的研究集中在富锂锰基和高镍三元材料，改进方法包括元素掺杂、晶粒调控、缺陷修复及表面工程等。负极材料的研究集中在硅颗粒的黏结与界面保护，以及金属锂负极的集流体、保护层和微观结构调控等方面。固态电解质方面研究了卤化物、硫化物及氧化物电解质的组成与结构、离子传输、环境稳定性和界面相容性。液态电解液相关工作包括适应高电压和宽温运行、改善硅负极与金属锂界面、提升快充性能的溶剂、锂盐及添加剂等。关于固态电池，正极与电解质的界面反应、合金负极的应力调控、固固接触及快充运行的相关论文较多。电池技术研究还包括锂硫、锂氯和锂溴等转化型正极材料电池、准固态无负极电池等。表征分析涉及电极循环中的结构与界面变化、固态电解质的形成过程、锂沉积、电接触退化及电池安全性等方面。理论与模型研究关注电化学力学耦合行为、石墨界面电子转移，以及固态电解质晶界、复合界面和扩散路径对离子输运的影响等。
-
-作者：郑博文、孙蔷馥、岑官骏、乔荣涵、戴玮芃、张新新、刘长洋、李珞宁等 | DOI：10.19799/j.cnki.2095-4239.2026.0887 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>郑博文</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0887</category>
-</item>
-<item>
-<title>基于动态分解组合预测模型的新政策下抽水蓄能收益测算</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</guid>
-<description>在电力系统新能源渗透率持续攀升的发展背景下，抽水蓄能是保障电网调峰、新能源消纳的关键储能载体。《关于完善发电侧容量电价机制的通知》新政落地，重构了抽水蓄能原有盈利模式，在容量补偿基础上引导抽蓄全面参与电力现货、辅助服务市场，拓宽收益来源。为量化新政落地后抽水蓄能现阶段与中长期收益变化规律，本研究构建了融合动态分解电价预测技术的抽水蓄能全周期综合收益测算模型。首先依据新政计价规则建立省级统一容量补偿核算模型，以市场电价为驱动信号、全周期收益最优为目标搭建现货竞价优化运行模型，结合区域市场细则完善辅助服务收益核算公式，耦合形成多收益来源一体化经济评价体系。然后，结合分解算法与机器学习的优势，搭建基于动态分解的电力现货价格预测模型。最后，选取蒙西某1200 MW装机抽水蓄能电站实证测算与敏感性分析。研究表明：现货市场模式可更加灵活地提升抽水蓄能电量收益空间，降低建设投资和提升电价预测准确率是提升收益能力的强敏感因素；测算预判未来5年蒙西区域现货电价呈逐年下行态势，抽水蓄能现货获利空间持续收窄，需通过优化调度策略、灵活参与多元市场对冲电价下行风险。
-
-作者：窦东、樊伟 | DOI：10.19799/j.cnki.2095-4239.2026.0491 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>窦东</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0491</category>
-</item>
-<item>
-<title>基于弛豫时间分布和物理信息神经网络的锂离子电池健康状态估计</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</guid>
-<description>精准的健康状态预测对于保障锂离子电池的运行安全至关重要。工程中多通过采集充放电片段的电压、电流、温度等信息，基于数据驱动的AI模型分析其时域特征，实现锂离子电池的健康状态（state of health，SOH）预估。然而传统方法易受复杂运行工况干扰，导致模型泛化失效。本研究提出一种融合弛豫时间分布（distribution of relaxation times，DRT）与物理约束神经网络（physics-informed neural networks，PINN）的SOH估计方法。该方法将频域阻抗数据映射至弛豫时间尺度域，增强不同时间尺度阻抗响应的可分辨性，并提取与电池衰减过程相关的健康特征。进一步结合物理信息神经网络，将电池衰减规律作为物理约束融入损失函数，提升模型在小样本与变工况下的稳定性。结果对比显示，相较于多层感知器、卷积神经网络、Transformer及极限梯度提升（extreme gradient boosting，XGBoost）等模型，本方法在测试集上取得了更低的均方根误差（root mean square error，RMSE）和平均绝对百分比误差（mean absolute percentage error，MAPE）。这表明将弛豫时间分布特征与物理约束神经网络相结合，可有效提升锂电池SOH估计性能。
-
-作者：张俊军、何十全 | DOI：10.19799/j.cnki.2095-4239.2026.0373 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>张俊军</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0373</category>
-</item>
-<item>
-<title>含跟-构网储能的新能源场站建模及稳定性提升策略</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</guid>
-<description>随着高比例新能源接入电网，新型电力系统呈现系统惯量低、支撑能力不足、局部电网强度弱化等特征。在此运行工况下，采用跟网型控制的新能源场站易出现弱电网交互失稳问题，构网型储能的接入成为提升新能源场站运行稳定性的关键路径。然而为进一步兼顾电网响应和稳定性需求，现有学者提出储能场站以跟网型和构网型两种控制模式接入新能源场站中，形成“跟网型新能源+跟网型储能+构网型储能”结构，该结构是未来新能源场站的发展趋势，其建模及稳定性提升策略是目前研究重点。本文首先对新型电力系统结构及跟网型和构网型两种控制模式进行介绍，并对跟构网混合控制场站结构进行梳理总结，按照规模分为独立新能源场站和场站集群；其次，对混合控制场站的建模方法及稳定性分析进行梳理总结，并进一步按照扰动程度，将混合控制场站的稳定性提升策略分为小扰动和大扰动两类进行梳理，介绍目前稳定性提升控制方法；最后对跟-构网混合控制模式进行总结展望，指出未来研究重点，为后续“新能源+储能”的混合控制模式研究提供参考，进一步推动新型电力系统的建设发展，助力保障其安全稳定运行。
-
-作者：李明、郑宗明、裴建楠、段若楠、邹菲 | DOI：10.19799/j.cnki.2095-4239.2026.0584 | 在线日期：2026-11-25</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>李明</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0584</category>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</guid>
 <description></description>
-<pubDate>Wed, 23 Dec 2026 16:27:43 +0800</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
 <link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</link>
 <guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</guid>
 <description></description>
-<pubDate>Wed, 23 Dec 2026 16:27:43 +0800</pubDate>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</guid>
+<description></description>
+<pubDate>Thu, 24 Dec 2026 16:26:48 +0800</pubDate>
 </item>
 </channel>
 </rss>
