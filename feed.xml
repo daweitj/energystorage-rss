@@ -5,282 +5,278 @@
 <link>https://www.energystorage-journal.com/zh/issues/</link>
 <description>《储能科学与技术》最新在线发布文章（标题、作者、摘要、DOI），由站点 sitemap 与文章页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:18:16 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:24:23 +0800</lastBuildDate>
 <ttl>360</ttl>
 <generator>energystorage-rss</generator>
 <item>
-<title>面向氢能产业需求的新兴交叉学科建设与研究生培养模式研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0981/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0981/</guid>
-<description>氢能产业对研究生能力的要求随制、储、输、用氢四个环节而异。本文主要研究的问题是如何根据四个氢能产业的环节确定学科方向、安排培养任务并设计评价指标。结合分析氢能产业发展趋势、人才需求特征和高校现有学科基础，本文提出面向氢能全产业链的研究生培养方案。方案设置氢制备、氢储运、氢应用和氢安全四个新兴交叉学科方向，其中氢安全的要求贯穿氢的制备、储运与终端利用。研究生的科研训练与工程实践采用学科交叉、科教协同、产教融合和国际合作相结合的“四位一体”培养模式。课程按基础理论、关键技术、工程应用和交叉拓展四个层次递进，课程设计引入实验室研究任务和企业运行数据。本文通过可持续发展认知、系统思维、绿色工程决策、创新实践和协同合作五个维度设计量表来评价绿色人才素养，利用两组前后测数据演示信效度检验、验证性因子分析及组间变化比较的过程。绿色工程决策和系统思维的净提升值分别为0.74分和0.68分，说明该方法可用于比较不同维度的得分变化。上述方案将产业需求识别与学科资源整合相衔接，把绿色素养培养和量化评价反馈纳入研究生培养模式创新，为能源类新兴交叉学科建设和可持续发展导向的研究生教育改革提供参考。
+<title>最大扩径位置对双锥形封堵体界面传力与变形的影响研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0934/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0934/</guid>
+<description>为明确压气储能人工硐室双锥形封堵体最大扩径截面位置对界面传力与变形的影响，以中国西北某工程为背景，建立考虑围岩弹塑性变形和封堵体—围岩界面开合的三维接触模型。保持封堵体总长、端部直径、最大直径及材料和加载条件不变，定义高压端至最大扩径截面的距离与封堵体总长之比为位置参数λ，设置λ=0.30～0.70的5个位置工况。以施压前自重与初始地应力静力平衡状态为基准，分别计算高、低压侧界面法向力和切向力的轴向分量增量，结合区段平均接触压力、承压面积占比和界面相对位移，分析截面位置变化对界面传力与变形的作用。结果表明，在最大运行内压17.52 MPa下，随λ由0.30增至0.70，高压侧轴向力增量分担比例由16.88%升至76.23%，承压面积占比由0升至71.51%；其中λ=0.30时高压侧界面完全脱开，其16.88%的分担比例源于初始接触力卸载，不代表加载后仍在承压。各工况最大扩径截面低压侧相邻1 m区段的平均接触压力均高于高压侧相邻区段，两侧压差随λ增大由5.57 MPa降至0.94 MPa。与此同时，高压侧最大法向张开增量由6.30 mm降至5.35 mm，但高压端平均轴向位移和高压侧最大剪切错动增量分别增大30.46%和53.89%。高压侧接触状态改善与整体轴向位移、剪切错动减小并不同步，工程选位时需结合封堵体位移控制要求与密封体系的允许法向张开量、剪切错动量综合校核。
 
-作者：史程、唐先智、张静、张亮、祝健、李楠 | DOI：10.19799/j.cnki.2095-4239.2026.0981 | 在线日期：2026-12-18</description>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>史程</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0981</category>
+作者：巫裕斌、陶君、刘元玺、张焕强、梁伟、张彬、程少振、马洪岭 | DOI：10.19799/j.cnki.2095-4239.2026.0934 | 在线日期：2026-12-26</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>巫裕斌</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0934</category>
 </item>
 <item>
-<title>压缩空气储能储气装置研究进展</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0997/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0997/</guid>
-<description>压缩空气储能（CAES）被广泛认为是目前最具前景的大规模长时储能技术之一，储气装置作为系统核心装备，既决定电站选址，也直接影响系统储能容量与建设投资。近年来，随着压缩空气储能技术的快速发展，对储气装置的要求越来越高，人们不断寻求大规模储气技术的突破。因此，本文以储气装置本体为主线，梳理地下（盐穴、废弃矿井、人工硐室）、地上（钢制管道、复合材料管道）和水下（柔性气囊、带压载管路、混凝土储气室）三类装置性能特点和研究现状，并结合国内外典型工程案例，明确区分投运、在建、试验验证等工程状态，以电站度电建设成本为统一口径开展经济性横向比较。结果表明，盐穴压缩空气储能电站度电建设成本最低，但以场址稀缺为代价；人工硐室是摆脱选址限制最现实的方向，但需重点降低造价并验证密封。同时讨论循环压力波动、温度交变、结构疲劳、气体泄漏与材料腐蚀等成本之外的运行约束。最后对储气装置的发展进行了总结和展望，旨在为大规模储气技术的研究提供指导。
+<title>基于多参量耦合的磷酸铁锂电池热失控行为特征研究及早期预警方法</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0918/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0918/</guid>
+<description>磷酸铁锂（Lithium iron phosphate, LFP）电池广泛应用于储能系统，但热失控（Thermal Runaway, TR）仍是其面临的主要安全问题之一。为建立可靠的早期预警判据，本研究系统探究了不同加热功率和荷电状态（State of Charge，SOC）下，22 Ah方形磷酸铁锂电池热失控过程中温度、电压、产气和膨胀力等多参数的耦合演化特征。在3种外部加热功率（300、400和500 W）和2种初始SOC（50%和100%）条件下开展了热失控实验。结果表明，各特征参数在时间上呈现出清晰的耦合演化顺序：首先出现异常膨胀力，随后安全阀开启并伴随气体快速释放，最后电池温度急剧升高并发生热失控。在6种不同工况下，异常膨胀起始时刻分别比安全阀开启提前305、353、252、238、194和148 s。提高加热功率和SOC显著促进了电池早期产气，且在整个过程中，H2和CO2均为主要气体产物。异常膨胀阶段H2占所测的气体的32.87%-84.61%，安全阀开启后升高至56.01%-90.31%。最后，基于多参数的时序耦合特征，提出了一种基于膨胀力、气体与温度信号的时序特征构建的三级预警方法：膨胀力增长速率≥5 N/s触发Ⅰ级预警；安全阀开启触发Ⅱ级预警，气体响应辅助识别，优化传感器设置；温升速率≥1℃ /s触发Ⅲ级热失控预警，为电池储能系统的安全运行与热失控预警提供思路。
 
-作者：苏旭、李文凯、李姜华、李孝军、沈昊天、刘长春、周学志、徐玉杰等 | DOI：10.19799/j.cnki.2095-4239.2026.0997 | 在线日期：2026-12-18</description>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>苏旭</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0997</category>
+作者：方雅琪、陈诺、李婕、张引、汪文杰、刘盼 | DOI：10.19799/j.cnki.2095-4239.2026.0918 | 在线日期：2026-12-26</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>方雅琪</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0918</category>
 </item>
 <item>
-<title>全钒液流电池三维多物理场电化学模型关键参数研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0973/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0973/</guid>
-<description>针对全钒液流电池（VRFB）三维多物理场模型预测精度依赖输入参数可靠性的问题，建立了耦合流体流动、物质传递、电荷守恒与Butler-Volmer反应动力学的三维模型，并以实验参数替代文献默认值作为模型输入。模型采用Brinkman方程描述多孔电极流动，Nernst-Planck方程与电中性条件描述离子传递，正负极反应动力学分别由VO2+/VO2+与V2+/V3+ 电对的Butler-Volmer方程控制。实验在50% SOC下通过电化学阻抗谱（EIS）结合CNLS等效电路拟合，获取欧姆阻抗0.039 Ω和电荷转移电阻0.015 Ω；通过电流中断测试量化欧姆极化在总电压损失中的占比；采用极限电流密度法在对称电池中测定局部传质系数；通过恒流阶梯充电的活化极化测试，由Tafel截距提取正负极交换电流密度与反应速率常数。将上述参数输入COMSOL三维模型后，不同电流密度下恒流充放电的预测极化曲线与实验吻合，误差在7%左右。模型还输出了流场、钒离子浓度场与电流密度场的三维空间分布，可识别传质受限区域与极化主导机制。该参数获取—输入—验证流程为VRFB高精度仿真与流场优化提供了方法学参考。
+<title>不同尺度锂离子电池储能系统消防安全控制技术研究进展</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0995/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0995/</guid>
+<description>锂离子电池储能系统作为新型电力系统建设的重要组成部分，其安全与稳定运行直接关系储能行业的规模化发展。然而，现有研究多关注特定储能尺度下的消防安全问题，缺乏对不同尺度锂离子电池储能系统消防安全控制技术的系统总结与差异化分析。本文将锂离子电池储能划分为储能柜、储能舱和大型储能电站三种尺度进行研究，系统梳理了不同尺度下锂离子电池热失控传播特征、火灾探测预警、灭火、防爆及消防联动技术的研究进展，并结合国内外相关标准规范，分析了现有技术的工程应用瓶颈。研究表明，储能系统尺度的扩大的同时，储能系统空间结构与集成方式的差异影响热失控传播路径及火灾演化特征。火灾预警由柜级电池本体异常识别拓展至舱级气体扩散监测及站级多单元风险研判与分级预警。灭火技术由柜级局部抑制与持续冷却向簇级靶向灭火、舱级全淹没灭火协同发展，并进一步强化储能电站级分区灭火与热蔓延阻断。防爆控制重点由柜内可燃气体积聚控制逐步转向舱级通风、泄爆协同和站级燃爆事故扩展防控。消防联动则分别侧重柜级故障隔离、舱级多设施联锁及站级多系统协同处置。应依据不同尺度下热失控传播路径与事故影响范围，差异化配置探测、灭火、防爆及消防联动措施。研究结果可为不同尺度锂离子电池储能系统的消防控制技术优化提供参考与建议。
 
-作者：帅争峰、张祺、马宗仁、王慧、郝强州、蔡忠全、刘振、吴静波 | DOI：10.19799/j.cnki.2095-4239.2026.0973 | 在线日期：2026-12-15</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>帅争峰</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0973</category>
+作者：谢光辉、郭惠、王少鹏、徐家骅、刘田田、石龙 | DOI：10.19799/j.cnki.2095-4239.2026.0995 | 在线日期：2026-12-26</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>谢光辉</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0995</category>
 </item>
 <item>
-<title>面向高比例风光消纳的氢储能系统多尺度优化方法综述</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0779/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0779/</guid>
-<description>高比例新能源接入背景下，风光出力随机波动以及氢能设备变工况运行使氢储能系统（Hydrogen Energy Storage Systems, HESS）的规划与运行优化面临多时间尺度协同挑战。本文围绕面向风光波动的氢储能系统多尺度优化方法，从建模基础、协同优化、求解算法及评价体系四个方面系统总结相关研究进展。在建模方面，归纳了风光不确定性建模与设备动态衰减建模方法，分析多物理场模型、数据驱动模型及半经验模型在不同研究尺度下的适用特点；在优化方面，梳理了长期容量规划与短期运行调度及协同优化的主要研究方法，总结了确定性规划、随机优化、鲁棒优化以及多时间尺度滚动优化对不确定性的处理方法；在求解方面，对比了数学规划、分解算法、元启发式算法及数据驱动方法的应用特点，并讨论神经网络代理模型、模型预测控制（Model Predictive Control, MPC）与深度强化学习（Deep Reinforcement Learning, DRL）融合方法在实时优化中的应用特点；在评价方面，归纳了经济性、可靠性、环境性及电网友好性等指标体系，并分析不同运行场景下系统综合性能评价方法。最后，针对现有研究在动态模型真实性、跨尺度协同优化及智能算法工程应用方面存在的不足，提出未来研究方向，为高比例风光消纳背景下氢储能系统规划、调度与控制优化提供参考。
+<title>面向配电网末端保供和电能质量治理的储能控制技术</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.1033/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.1033/</guid>
+<description>为满足配电网末端重要负荷的连续供电需求，并改善不平衡和非线性负载条件下的电能质量，基于三相四桥臂T型三电平功率电路，提出一种融合并离网运行、双向平滑切换与电能质量治理的储能统一控制策略。并网运行时，在功率控制基础上，结合负载无功需求和分相功率调节，实现无功补偿与三相电压不平衡治理。通过同步解调和两级低通滤波提取谐波分量，结合比例谐振与重复控制实现谐波电流补偿；离网运行时，将电压与频率控制同分序电压控制结合，抑制不平衡负载引起的负序电压，改善非线性负载下的输出电压波形。通过功率外环与电压外环的切换，结合并网转离网时的电压参考衔接和离网转并网时的预同步控制，实现并离网双向平滑切换。通过100 kVA样机实验验证了上述策略的有效性。
 
-作者：彭嵩遥、郑骏杰、李永毅 | DOI：10.19799/j.cnki.2095-4239.2026.0779 | 在线日期：2026-12-15</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>彭嵩遥</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0779</category>
+作者：王佳雯、宫一玉、徐闯、宋宝同、顼佳宇、李福、唐西胜 | DOI：10.19799/j.cnki.2095-4239.2026.1033 | 在线日期：2026-12-26</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>王佳雯</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.1033</category>
 </item>
 <item>
-<title>不同荷电状态钠离子电池热失控动力学及产气特性研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0957/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0957/</guid>
-<description>钠离子电池因原料资源丰富和热稳定性良好，被认为是未来新能源电化学储能体系的重要补充，然而，安全隐忧问题依然是钠离子电池大规模储运及商业应用时的核心挑战，其危害程度与荷电状态（SOC）密切相关。为揭示荷电状态对商用18650钠离子电池（NaNi1/3Fe1/3Mn1/3O2|硬碳）热失控行为的影响机制，采用加速量热仪对不同SOC（0%-110%）电池进行热失控实验，结合动力学分析、气相色谱及X射线衍射等方法，多维度研究了不同SOC下电池热失控行为特征、动力学参数演变及产气特性变化规律。结果表明，当SOC≤70%时电池未发生明显热失控（最大升温速率&lt;10℃/min），SOC&gt;70%时电池均发生显著热失控，且随SOC升高，热失控触发温度逐渐降低，由75%SOC的286.2℃降至110%SOC的243.1℃，最大升温速率呈指数级增长，从75%SOC的36.93℃/min升至110%SOC的4511.83℃/min，增长了约122倍。在泄压后至热失控触发前出现一个新的斜率拐点TKNEE。动力学分析表明，表观活化能Ea和指前因子A从Ⅲ-A到III-B再到Ⅳ-A阶段逐级升高，可能与热失控过程中不同阶段主导反应的转变有关。产气分析显示，50%-110% SOC产气量由8.1 mmol增至83.1 mmol ，三种气体占比总和分别为：74.5%（50% SOC）、83.89%（80% SOC）、83.32%（100%SOC）、76.58%（110%SOC），均占总产气的70%以上。可燃气体H2+CO占比整体呈增加趋势，从50% SOC的33.5 %增至80%SOC的52.75%、100%SOC的50.46%、110%SOC的49.41%。综合风险评估结果表明，随着SOC升高，钠离子电池热失控单一指标并非线性增长，但整体热失控风险却逐渐增大。本研究初步揭示了钠离子电池不同SOC下热安全行为特征及规律，为钠离子电池安全应用提供了重要的技术参考。
+<title>基于DDPG调节参数的火储系统双时间尺度滑模自抗扰负荷频率控制</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0916/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0916/</guid>
+<description>针对高比例新能源接入背景下火储系统负荷频率调节难度增加的问题，提出一种基于深度确定性策略梯度算法(Deep Deterministic Policy Gradient, DDPG)调节参数的火储系统双时间尺度滑模自抗扰负荷频率控制策略。首先，建立考虑火电机组爬坡率和储能荷电状态(State of Charge, SOC)约束的火储系统模型；其次，设计线性扩张状态观测器对系统总扰动进行实时估计，并构造超螺旋滑模控制律实现扰动补偿；最后，采用DDPG智能体根据系统运行状态调节控制增益估计值、控制器带宽、观测器带宽和滑模切换增益，形成外层慢速调节参数与内层快速扰动抑制相协调的双时间尺度控制结构。仿真结果表明，所提策略在多种工况下均能有效减小频率偏差并改善系统动态响应。相较于同结构的固定参数控制，频率偏差与区域控制误差在多幅值阶跃、多阶段连续负荷及随机净负荷扰动下分别改善5.6%-7.9%、3.1%-6.3%和4.3%-4.7%，同时SOC约束能够实现储能充放电功率的平滑调节。
 
-作者：孙建丹、汪红辉、栾伟玲 | DOI：10.19799/j.cnki.2095-4239.2026.0957 | 在线日期：2026-12-15</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>孙建丹</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0957</category>
+作者：吴钊斌、王育飞、陈华彬、李佰成 | DOI：10.19799/j.cnki.2095-4239.2026.0916 | 在线日期：2026-12-24</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>吴钊斌</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0916</category>
 </item>
 <item>
-<title>GB/T 46990—2025《混合动力汽车用双电层电容器电性能要求及试验方法》标准解读与分析</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0992/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0992/</guid>
-<description>为规范混合动力汽车用双电层电容器产品质量，我国修改采用IEC 62576:2018制定推荐性国家标准GB/T 46990—2025。本文对比了GB/T 46990—2025与IEC 62576:2018的测试项目和技术内容，系统分析了范围及术语、新增要求章节、内阻测试方法更改等主要技术差异及其原因，并对耐久试验、热平衡时间等资料性附录（不设定判定指标要求）的技术作用进行了解释说明，可为相关产品的研发、检测和验证提供参考。在标准制定过程中，一方面结合国内产业发展需求，新增了外观、极性标识以及容量、最大功率密度、电压保持特性、能量效率等性能指标要求；另一方面，基于国内测试经验，增加了环境条件与外观试验方法，并在内阻测试中以电压反弹法和放电压降法替代了IEC 62576:2018的最小二乘法，有效解决了原方法测试误差大、低内阻产品易出现负值的问题。最后本文展望了未来双电层电容器标准的研究方向。
-
-作者：牛萍健、柳邵辉、吕鑫波、郝维健 | DOI：10.19799/j.cnki.2095-4239.2026.0992 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>牛萍健</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0992</category>
-</item>
-<item>
-<title>全钒液流电池电极催化界面研究进展</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0971/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0971/</guid>
-<description>全钒液流电池（VRFB）具备本质安全、循环寿命长、功率与容量解耦、环境相容性好的技术特征，广泛应用于大规模电网调峰、电网波动平抑、可再生能源消纳等领域，是最具产业化前景的电化学储能技术之一。然而，钒离子氧化还原反应存在显著的电化学极化，且电压窗口较窄，限制了全钒液流电池向更高的电流密度和功率密度方向发展。传统石墨毡/碳毡电极固有催化活性不足，充放电过程极化大，并且电压电流曲线斜率较大，在倍率测试中能量效率下降显著，电极表面催化界面的设计成为破解该难题的关键。本文梳理了全钒液流电池体系催化界面构筑的系列研究进展，首先介绍了应用于全钒液流电池领域的先进分析与表征技术，提出了催化界面的综合评价体系。基于催化界面的不同构筑方法展开分类评述，重点探讨碳纤维表面上各类催化界面的构筑方案、催化转化机理与工程转化难点；剖析催化剂在强酸性钒电解液环境下面临的强酸腐蚀脱落、正负极副反应、传质与性能平衡、评价指标一致性、规模化制备等现实问题。总结现有界面构筑策略的优势与局限，提出未来电催化剂的发展方向，为高性能、低成本全钒液流电池电极催化界面的设计开发与工程化应用提供参考。
-
-作者：雷咸道、俞佳璐、尚森、王慧、张超、赵佳奇、卢彪 | DOI：10.19799/j.cnki.2095-4239.2026.0971 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>雷咸道</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0971</category>
-</item>
-<item>
-<title>计及非对称换流损耗的多区域多电压等级独立直流配电系统分布式优化调度方法</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0920/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0920/</guid>
-<description>针对大规模新能源接入背景下的源荷协同调度需求，以及现有研究对层间能量协调与区域间功率互济缺乏统筹考虑的问题，提出一种多区域多电压等级独立直流配电系统分布式优化调度方法。本文构建包含“高-中-低”多电压等级的多区域互联直流配电系统，并建立计及非对称换流损耗的优化调度模型。该模型描述跨区域、跨层级功率传输过程中双向变换器损耗随传输功率大小及方向的变化，并将储能、电氢转换以及区域间与层间功率协调纳入调度过程。在此基础上，设计“本地求解—边界协调”的分布式优化框架，将全局优化问题按区域划分为多个局部子问题，并采用自适应交替方向乘子法协调区域间边界交换功率。算例结果表明，所提方法能够降低系统综合运行成本，并有效提高新能源消纳率与负荷供电满足率。
-
-作者：赵倩宇、李佳桐、郭陆阳、王博、王守相 | DOI：10.19799/j.cnki.2095-4239.2026.0920 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>赵倩宇</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0920</category>
-</item>
-<item>
-<title>邻菲啰啉添加剂对磷酸锰铁锂/石墨电池负极锰沉积与界面阻抗的影响</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0818/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0818/</guid>
-<description>本文介绍了磷酸锰铁锂（LiMnxFe1-xPO4，LMFP）的失效机制，选择采用电解质改性策略，选取5-氟尿嘧啶（5-FU）、5-氰基尿嘧啶（5-CN-U）、联吡啶（bpy）及邻菲啰啉（phen）四种含氮杂环型锰离子络合添加剂剂进行性能对比，并进一步对phen添加量进行梯度优化。电化学测试结果表明，phen具有最佳的综合改性效果，其最佳添加量为0.1%。适量phen的引入可有效提升电池在2—3C大倍率范围内的充放电性能，并改善其在25℃和45℃下的循环稳定性；同时，未观察到初始阻抗或不可逆容量损失的明显增加。结合理论计算、电化学阻抗谱（EIS）和X射线光电子能谱（XPS）分析可知，phen通过双齿含氮配位位点与游离Mn2+形成稳定的螯合结构，抑制Mn2+向负极迁移和沉积；同时促进正极表面形成致密的正极电解质界面（CEI）膜，从而减缓锰离子溶出及电解液副反应。值得注意的是，过量phen会导致界面膜过度增厚，增大电荷转移阻抗，进而恶化电池性能。该高效锰离子络合添加剂的开发，为LMFP功能电解液的设计与优化提供了实验依据和理论支撑。
-
-作者：魏海涛、潘康华、陈俊豪、胡世杨、刘范芬 | DOI：10.19799/j.cnki.2095-4239.2026.0818 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>魏海涛</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0818</category>
-</item>
-<item>
-<title>超长寿命动力电池现状及进展</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0943/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0943/</guid>
-<description>动力电池寿命正由原来的一种技术指标，逐渐演变成影响车辆残值、质保成本以及碳足迹的可计价资产。超长寿命不是单一电池命题，而是贯穿整个产品生命周期的系统工程。乘用车应用场景的多样化使得电池的设计逻辑与应用场景紧密联系，超长寿命目标的达成主要基于化学体系、制备工艺、过程控制、封装形式以及产品设计之间的协调配合。行业内将测试寿命和实际使用寿命概念等同化，但是二者之间存在着明显的差异，这是因为设计寿命、测试寿命和使用寿命不能互相等同，实验室加速老化测试容易引发某些特定的失效模式，真实场景下的等效循环寿命需结合失效机理进行修正。动力电池的老化是由很多因素共同影响的，主要的诱因有温度、荷电状态（SOC）、放电深度（DOD）和电流这四个因素，且各因素之间相互影响，产生叠加激化效应，从而造成日历寿命和循环寿命的非线性叠加。因此，电池的超长寿命不能依靠单点改进来实现。大圆柱电池由于其结构特点，在寿命初期（BOL）到寿命终期（EOL）期间膨胀和约束力方面比方形有优势，进而可以实现更长的使用寿命。电池技术升级之外，超长寿命的实现还需要AI健康预测、电池管理系统（BMS）、云端数字孪生等多方面的支持，而且依靠质保体系、行业标准、商业机制的共同作用实现。本文从整车工况、寿命分解、产品闭环、行业协同等多方面，对大圆柱电池的结构特点以及多域耦合控制机制进行分析，表明动力电池领域由原来的以能量为中心向以寿命、安全、全生命周期价值为中心转变的趋势。
-
-作者：何巍、武迦琦、宋鹏元、黄河、李景怡、谭柔 | DOI：10.19799/j.cnki.2095-4239.2026.0943 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>何巍</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0943</category>
-</item>
-<item>
-<title>高电压水系锂离子电池储能系统技术经济性分析</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0903/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0903/</guid>
-<description>高电压水系锂离子电池凭借本征安全特性和较高的能量密度，成为高安全储能场景的重要技术路线，但高浓度锂盐带来的成本压力制约对其商业化前景的客观判断，目前缺少全生命周期视角下对储能系统的量化经济评估。本文构建了覆盖初始投资、运行维护、充电能耗和退役回收全生命周期的平准化储能成本（LCOS）测算模型，以25 MW/100 MWh储能系统为基准，分析了核心参数对储能成本的影响规律，并通过敏感性分析明确降本路径优先级。基准工况下高电压水系锂离子电池的LCOS为1.02元/kWh，高于成熟磷酸铁锂体系。多参数协同优化结果表明：当初始容量投资降至700元/kWh，循环寿命提升至7000次，回收残值率达到25%时，储能系统的LCOS可降至0.54元/kWh，具备规模化推广的经济潜力。本研究结果可为高电压水系锂离子电池的技术优化与工程应用提供技术经济决策依据。
-
-作者：强也、赵晓辉、魏远、白清川、卢九州、但德鑫、樊贺飞、索鎏敏 | DOI：10.19799/j.cnki.2095-4239.2026.0903 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>强也</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0903</category>
-</item>
-<item>
-<title>基于PSO算法改进初始值的MIUKF估计锂电池SOC方法</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0770/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0770/</guid>
-<description>针对锂离子动力电池SOC估计过程中传统滤波算法对初始值敏感、前期收敛速度不足的问题，提出一种基于粒子群优化（PSO）改进初始值的多新息无迹卡尔曼滤波（MIUKF）SOC 估计方法。研究选用二阶 RC 等效电路描述电池动态特性，建立对应的状态空间方程，完成模型参数离线辨识。引入PSO算法对SOC初始值开展以整体误差最低为目标的离线预寻优，将优化得到的初始状态输入MIUKF，借助多新息机制融合历史新息信息，增强滤波器的修正能力，改善滤波收敛特性。在BJDST、FUDS、DST、US06 四种典型动态工况下开展仿真验证，同时在不同温度、不同初始SOC偏差条件下测试算法的适应性。仿真结果表明，PSO‑MIUKF能够稳定跟踪真实SOC，FUDS工况下RMSE最低可达0.27%；在多种工况与温度条件下，该算法的RMSE、MAE 指标均优于UKF与MIUKF。相较于人为设置初值的MIUKF，所提算法收敛时间降至0.1ms，估计精度提升27%～85%，可有效抑制初始误差随迭代不断传播，收敛过程更加平稳。该方法具备良好的工况适应性与鲁棒性，可为电池管理系统实现SOC快速、高精度估计提供可行思路。
-
-作者：刘德强、谭泽飞、陈文刚、康恒心、包广元、项乙息 | DOI：10.19799/j.cnki.2095-4239.2026.0770 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>刘德强</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0770</category>
-</item>
-<item>
-<title>基于聚阴离子型钠离子电池单体热失控产气特性的火灾数值模拟研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0870/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0870/</guid>
-<description>为将热失控产气实测数据用于燃烧模拟，以160 Ah聚阴离子型方形钠离子电池单体为对象，在半开敞空间开展过热触发热失控原位产气测量与强制点火燃烧试验，获得产气组分的时程演化与累计占比，以及喷出物质量流量、阀口温度和热释放速率。将实测组分、质量流量与阀口温度分别作为组分、质量与热边界条件接入火灾动力学模拟器（FDS），建立单体产气燃烧模型；热释放速率不参与建模，仅用于检验。针对喷出物中不可燃物质占比难以直接测量的问题，比较恒定占比与随产气进程递减的时变占比两种取法。结果表明：产气以碳酸二乙酯（DEC）、H2与CO2为主，合计近90%，组分由初期溶剂蒸气主导转为中后期以小分子可燃气体为主；实验峰值热释放速率169.8 kW，0~120 s累计放热12318 kJ，燃烧效率68.2%。恒定占比可再现射流火焰的建立与衰减，但偏差呈前期偏高、后期偏低；改用递减的时变占比后，峰值与放热时程明显改善，累计放热缺口却未减小，说明入口边界只能调整放热的时间分配、不能补足总量。产气主阶段结束后实验放热转入壳体内凝相物质的缓慢氧化，不在气相燃烧模型的描述范围内。据此，模型适用于射流火焰主导阶段，凝相燃烧需另行建模；本文建立的实测数据向边界条件的转换方法可为储能系统火灾仿真提供经实验校准的输入依据。
-
-作者：吴静云、王仪涵、蔚鑫宇、郭鹏宇、郭峰、朱国庆 | DOI：10.19799/j.cnki.2095-4239.2026.0870 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>吴静云</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0870</category>
-</item>
-<item>
-<title>锂离子电池模组燃烧及多相体系灭火剂抑制实验研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0843/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0843/</guid>
-<description>锂离子电池被广泛应用于电化学储能和新能源汽车领域，但是由于其高能量密度及含有可燃性化学物质，在滥用条件下极易发生热失控燃烧并造成严重灾害。针对锂离子电池模组的热失控燃烧抑制问题，本研究采用一种多相体系灭火剂用于锂电池模组过充燃烧抑制试验研究，以磷酸铁锂电池模组和三元锂电池模组为研究对象，对比研究多相体系灭火剂对两种常见锂电池模组热失控燃烧蔓延的抑制作用。结果表明，磷酸铁锂电池模组过充热失控未直接起火，但电池表面温度最高可达365℃，三元锂电池模组过充热失控发生起火燃烧，火焰最高温度超过1200℃，两种电池均发生了热失控蔓延。灭火实验中，多相体系灭火剂2 s扑灭燃烧的磷酸铁锂电池明火，7 s扑灭燃烧的三元锂电池明火，扑灭明火的单位能量灭火剂用量分别为2.7 g/Wh和6.5 g/Wh，灭火抑制两种电池复燃的单位能量灭火剂总用量分别为9.1 g/Wh和8.9 g/Wh，与燃烧电池相邻的电池表面温度低于50℃，较好抑制了热失控蔓延。多相体系灭火剂灭火未引发电池模组发生外部短路导致的二次危害，其会在电池表面形成阻隔层，起到持续降温和隔热隔氧作用。
-
-作者：宋鹏璠、张怡、徐自强、张平、刘振飞 | DOI：10.19799/j.cnki.2095-4239.2026.0843 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>宋鹏璠</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0843</category>
-</item>
-<item>
-<title>基于电-热-流动耦合模型的浸没式冷却锂电池数值模拟研究</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0892/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0892/</guid>
-<description>介电流体具备较高的比热容，广泛应用于AI数据中心、电力设备以及高比能锂离子电池热管理系统（BTMS）。本文基于脉冲放电测试数据（HPPC），建立了电池的二阶等效电路模型（ECM），并结合计算流体力学（CFD）构建了电—热—流动的多物理场数值模型用于探究浸没冷却系统（ICS）的性能参数。此外，探究了导流板、介质选型以及流量对ICS设计的影响，并用最大温度（TMax）、温差（ΔT）、压降（ΔP）和努塞尔数（Nu）定量分析ICS的换热性能。结果表明：首先，导流板孔型通过改变冷却液分配影响散热。变压器油冷却下，流线型孔在2.0 C时的最大温度为34.25℃，较圆孔和齿状孔分别降低1.35℃和2.95℃。其次，在给定工况下，聚α-烯烃油（PAO）具有较好的降温效果与较低的流动阻力，相比变压器油（TO），ΔP降低了18.35%。最后，提高进口雷诺数能够降低温度及温差，但降温幅度逐渐减小，压降持续增加。在高倍率3.0C放电条件下，雷诺数（Re）为1542，可将温度降低至38.58℃。因此，流量优化需兼顾峰值温度、温度均匀性与压降的平衡。本文的研究结果可为相关BTMS设计提供有价值的参考依据。
-
-作者：张琪浩、徐一峰、王海民 | DOI：10.19799/j.cnki.2095-4239.2026.0892 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>张琪浩</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0892</category>
-</item>
-<item>
-<title>惯量飞轮耦合同步机组发电与调相工况惯量支撑特性及配置约束</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0921/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0921/</guid>
+<title>基于机理数据混合驱动的电化学储能电站智能数字孪生体建模技术</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0911/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0911/</guid>
 <description>
 
-作者：叶佳、魏路、张华良、戴兴建、徐玉杰、陈海生、王吉红 | DOI：10.19799/j.cnki.2095-4239.2026.0921 | 在线日期：2026-12-10</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>叶佳</dc:creator>
-<category>10.19799/j.cnki.2095-4239.2026.0921</category>
+作者：宋梦琼、彭宇、张婧、夏克勤、丁安梓 | DOI：10.19799/j.cnki.2095-4239.2026.0911 | 在线日期：2026-12-23</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>宋梦琼</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0911</category>
+</item>
+<item>
+<title>电解铝负荷弹性与电池储能的经济性边界研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.1036/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.1036/</guid>
+<description>电解铝年用电量约占全社会用电量的6%，电解槽的热惯性赋予其短时降负荷能力，常被视为低成本灵活性资源。针对可调容量与可用储能被混同、错峰与限产口径混用的问题，构建错峰、限产与配储三种调节模式的单位电量成本函数，以吨铝电耗、阳极效应阈值与恢复期约束标定参数，求解负荷弹性与电池储能的经济性边界。结果表明：单次调节不超过2h、年调用不超过50次/a构成两条硬边界，边界内错峰成本为0.063元/kWh，约为电池储能平准化成本0.131元/kWh的48%；越界后错峰退化为限产，成本升至0.593元/kWh。50万t/a电解铝厂年可提供调节电量约1.54万MWh，仅为同等容量电池的1/9。强度法配额下错峰碳收益为零，出口碳成本而非国内碳市场构成配储与绿电的主要驱动力。研究结果可为工业负荷灵活性评价与储能市场定位提供依据。
+
+作者：郭凯、张艳艳、李文洁 | DOI：10.19799/j.cnki.2095-4239.2026.1036 | 在线日期：2026-12-23</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>郭凯</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.1036</category>
+</item>
+<item>
+<title>高性能钠离子电池负极材料的制备及其电化学性能研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0958/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0958/</guid>
+<description>生物质具有成本低、来源广泛等优势，可用于制备钠离子电池硬碳负极材料。针对硬碳材料首次库仑效率偏低、倍率性能与循环稳定性欠佳等问题，本研究以天然结构致密的楠竹为前驱体，采用高温碳化与碱活化工艺制备楠竹基硬碳负极材料，通过扫描电子显微技术（SEM）、X射线衍射（XRD）、拉曼光谱（Raman）以及电化学测试等表征手段，系统研究了热解温度与KOH添加量对其微观结构及储钠性能的影响。结果表明，在1000～1400℃范围内，1300℃为最优热解温度，所得硬碳材料的可逆比容量为305.3 mAh/g。当KOH添加量为前驱体质量的20%时，所得HCpore‑0.2负极材料可逆比容量高达328.7 mAh /g，首次库仑效率为64.7%，0.2 C循环530次容量保持率可达82.7%，进一步提高KOH添加量虽然有利于加快钠离子传输、提升高倍率容量，但过度活化会导致孔结构破坏、比表面积增大，加剧界面副反应，造成平台储钠容量和首次库仑效率下降。以HCpore-0.2为负极材料组装的钠离子全电池在5 C倍率下可逆比容量高达91.3 mAh/g，在2 C条件下循环2000次容量保持率达到89.9%。通过调控热解温度和活性碱KOH添加量，可以有效调节硬碳材料的碳层及孔隙结构，优化Na+的存储行为，从而提升材料的储钠容量和动力学性能。本研究有助于推动竹基硬碳负极的应用，为高性能钠离子电池负极材料的设计提供参考。
+
+作者：杨发虎、张生娟、王建华、李凯明、汪玉浩 | DOI：10.19799/j.cnki.2095-4239.2026.0958 | 在线日期：2026-12-23</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>杨发虎</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0958</category>
+</item>
+<item>
+<title>液流电池碳基电极的传质约束与放大评价研究进展</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0972/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0972/</guid>
+<description>液流电池的电极性能由反应动力学、液相传质、流动阻力和电极压缩状态共同决定。与主要依赖离子扩散和界面储能的静态电化学储能电极不同，液流电池中的碳基电极既要提供稳定的电子传输和电化学反应界面，又要承担流动电解液的分配与传质功能。本文以液流电池为应用主线，系统讨论碳毡、碳布、碳纸等宏观纤维电极以及多孔碳、碳纳米管、石墨烯等复合改性组分和氧化还原靶向改性、缺陷类材料的结构特征、改性策略与性能边界，重点分析表面活化、杂原子掺杂、缺陷工程和纳米复合对反应动力学、润湿性、孔结构、传质和压降的耦合影响。文章指出，表面活化和催化层能够降低电荷转移阻力、改善电解液浸润并增加有效反应位点，但同时可能改变孔隙结构、降低渗透率、增加压降或引发长期脱落。因此，低电流密度下获得的电化学活性提升不能直接等同于高电流密度和电堆条件下的性能提升。进一步分析表明，从单电池向电堆放大时，大面积改性均匀性、流体分配、压缩一致性、涂层稳定性和泵功损失将成为限制碳基电极应用的关键因素。最后，本文提出面向液流电池的碳基电极评价应同时报告反应动力学、传质、压降、能量效率和长期稳定性，并建立材料-电极-单电池-电堆之间的性能传递关系，为较高电流密度和电堆尺度条件下的碳基电极设计与评估提供参考。
+
+作者：王浩、王忠亮、魏学文、史超、李娜、刘盛林、赵梓含 | DOI：10.19799/j.cnki.2095-4239.2026.0972 | 在线日期：2026-12-23</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>王浩</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0972</category>
+</item>
+<item>
+<title>可再生能源耦合情景下中国AEM水电解制氢的平准化成本与经济性拐点分析</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0993/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0993/</guid>
+<description>针对阴离子交换膜（AEM）电解槽能否及何时在平准化制氢成本（LCOH）上反超碱性（ALK）与质子交换膜（PEM）电解槽的问题，本文建立了考虑技术学习曲线与动态运行代价的三类技术LCOH动态模型，通过计算20年逐年现金流并由西北某风光场站8760 h出力时序折算电解槽动态运行系数，对比了三类水电解制氢技术的LCOH。基准情景下，2025年ALK、PEM、AEM的LCOH分别为15.68、20.71、26.57元/kg，AEM于2033年对ALK、2037年对PEM形成持续反超。静态口径对照表明，若忽略动态运行代价，则对于LCOH的计算结果整体偏低，且会高估ALK的经济性，AEM对ALK的反超年份将推迟5年。在本文情景与参数设定下的条件矩阵显示，AEM寿命和系统投资成本下限共同决定其反超能力。本文以20000 h和1750元/kW为基准情景；在其他参数不变时，若AEM寿命降至10000 h，则需将其系统投资成本下限降至1400元/kW及以下，才能分别于2035年和2038年对ALK和PEM形成持续反超。综上，AEM电解技术的产业化经济性需要耐久性与成本下限的协同改善。
+
+作者：许祎明、涂宏、周军、李少华、丁奕 | DOI：10.19799/j.cnki.2095-4239.2026.0993 | 在线日期：2026-12-23</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>许祎明</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0993</category>
+</item>
+<item>
+<title>盒式布水器开孔形式对矩形储热水箱热分层性能影响研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0700/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0700/</guid>
+<description>为减小水箱入口冷热水掺混对矩形储热水箱热分层的干扰，提高储热水箱的蓄热效率，本研究设计了一种区别于传统管式出流的矩形盒式布水器，其通过内部矩形缓冲腔实现大面积低速散流。采用Fluent软件建立水箱三维数值模型，针对盒式布水器的开孔位置与孔口形状进行数值仿真。选取斜温层厚度、理查森数（Ri）和热分层数（Str）作为水箱热分层性能的评价指标，探究了盒式布水器结构参数对水箱热分层效果的影响机制。研究结果表明，盒式布水器开孔位置对水箱热分层性能的影响最大，顶部开孔时斜温层厚度较侧部开孔和底部开孔分别平均减少了24.75%和58.02%，底部开孔时水箱的热分层效果最差。盒式布水器孔口形状带来的热分层效果受布水器开孔位置的影响，顶部和侧部开孔时条缝型热分层效果优于圆孔型，底部开孔时圆孔型热分层效果优于条缝型。顶部条缝型盒式布水器的热分层综合效果最优，相较水箱传统的H形布水结构，该方案可使矩形储热水箱斜温层厚度平均降低12.2%，Ri数和Str数均有所提高，可有效改善矩形储热水箱的热分层效果。本研究可为实际工程中矩形储热水箱布水器结构的设计与优化提供理论依据。
+
+作者：徐雪琦、任玉成、唐柏松、张鹏程、肖益民 | DOI：10.19799/j.cnki.2095-4239.2026.0700 | 在线日期：2026-12-22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>徐雪琦</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0700</category>
+</item>
+<item>
+<title>不同首次充气模式下压缩空气储能洞室的温度演化规律</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0706/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0706/</guid>
+<description>为准确掌握不同充气模式下压缩空气储能（CAES）洞室的温度演化规律，并实现洞室温升的有效调控，本工作基于Peng-Robinson真实气体状态方程，建立了考虑空气重力效应的热-流耦合数值模型，系统揭示了空气重力对CAES洞室温度场的作用机制。在此基础上，分析了不同充气模式下洞室的温升特性，并提出相应的温升调控策略。结果表明，立罐式CAES洞室温度响应的数值计算中不可忽略空气重力效应。温差导致的空气密度差异在重力作用下显著强化了洞室内的空气流动，使竖向壁面附近的流速达到7～8 m/s，约为忽略重力时（0.5 m/s）的14～16倍；洞室内空气平均温度峰值由128.3℃降至80.4℃，降幅为37.3%；空气温度空间分布更加均匀，局部高温区温度与空气平均温度之间的差异显著减小。延长首次充气时长以及采用低压阶段慢充的阶梯式充气模式，均可有效降低CAES洞室空气温度峰值及温升速率。当首次充气时长由24 h增至72 h时，空气平均温度峰值降幅约为21%；当0.1～0.3 MPa低压阶段的充气时长由1 h延长至2.6 h时，空气温度峰值降低约14.0℃。据此，提出“延长首次充气时长、降低低压阶段充气速率”的CAES洞室温升调控策略。
+
+作者：刘小刚、徐栋烨、袁自力、夏才初、金声尧、韩赟 | DOI：10.19799/j.cnki.2095-4239.2026.0706 | 在线日期：2026-12-22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>刘小刚</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0706</category>
+</item>
+<item>
+<title>温压条件下内衬储能硐室支护与密封界面力学性质试验研究</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0629/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0629/</guid>
+<description>压缩空气储能内衬硐室运行过程中，支护与密封界面处于复杂的温度和应力条件，其变形协调性与抗剪稳定性直接影响洞库密闭性和稳定性。为认识温度和法向应力作用下不同界面的力学响应规律，开展了不同温度（25℃、40℃和70℃）和法向应力（4 MPa、7 MPa和11 MPa）条件下灰岩-混凝土及混凝土-丁基橡胶组合试样的法向蠕变-直剪试验。研究了不同界面的法向变形、蠕变特征、剪切破坏行为及强度参数变化规律。研究发现：灰岩-混凝土组合试样在恒定法向荷载作用下表现出明显的衰减蠕变和稳定蠕变阶段，温度升高对其法向变形影响有限，但界面黏聚力随温度变化呈先降低后恢复的特征，由25℃条件下4.65 MPa降低至40℃条件下2.73 MPa，并在70℃恢复至4.58 MPa；灰岩-混凝土试样界面内摩擦角变化较小，该界面在试验温度范围内具有较好的温度稳定性。混凝土-丁基橡胶组合试样表现出明显的温度敏感性，温度升高导致丁基橡胶软化，法向蠕变变形和蠕变速率明显增长；同时，温度升高增强了橡胶变形能力，提高了界面贴合程度，在法向约束作用下增强了摩擦作用，使界面峰前摩擦角由5.95°提高至17.08°，峰后摩擦角由4.97°提高至15.33°，峰值及残余抗剪强度随温度升高而增加。两类界面的剪切变形规律存在明显差异，灰岩-混凝土界面主要表现为结构调整、刚度强化、刚度劣化和峰后破裂过程，而混凝土-丁基橡胶界面表现为弹性变形、屈服强化、峰后软化及残余摩擦过程。研究表明，温度作用对内衬硐室支护与密封界面的作用机制具有明显差异，灰岩-混凝土界面主要受胶结和摩擦作用控制，具有较好的温度稳定性；混凝土-丁基橡胶界面则表现出显著的温度依赖特征，其变形能力增强和界面抗剪承载能力提高改善了刚柔界面的变形协调性。本研究可为压缩空气储能内衬硐室支护与密封界面设计提供试验依据。
+
+作者：郭晨炜、陈世万、张云龙、郑克勋、付洋 | DOI：10.19799/j.cnki.2095-4239.2026.0629 | 在线日期：2026-12-22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>郭晨炜</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0629</category>
+</item>
+<item>
+<title>基于数据驱动的锂电池健康状态估计方法研究现状与进展</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0353/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0353/</guid>
+<description>随着锂离子电池在新能源汽车与大规模储能系统中的广泛应用，其健康状态（SOH）的精准、可靠估计已成为系统安全运行与经济优化的关键技术。数据驱动的SOH估计方法，因无需深入复杂电化学机理建模且具备强大非线性拟合能力，已成为近年来SOH估计的研究主流。本文旨在聚焦数据驱动领域的SOH估计方法及其发展现状，系统梳理并深度评述该领域的研究进展。首先，理清锂离子电池的老化机理、影响因素和健康状态估计概念。其次，从机器学习、深度学习及融合模型等方面综述了数据驱动SOH估计方法的研究及其应用，深入分析各类方法在精度、鲁棒性、计算效率和可解释性方面的优势与局限。在此基础上，分析了当前SOH估计研究在机理与数据融合、跨域泛化与终身学习算法、轻量化与协同学习架构、电池组健康状态协同估计等方面存在的共性问题与挑战。最后，给出了SOH估计领域所面临的前沿研究方向及发展趋势。
+
+作者：江善和、荣浩威、潘宜宏 | DOI：10.19799/j.cnki.2095-4239.2026.0353 | 在线日期：2026-12-22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>江善和</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0353</category>
+</item>
+<item>
+<title>基于健康特征增强与TCN-ASSA的锂离子电池RUL预测</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0345/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0345/</guid>
+<description>针对锂离子电池在循环老化过程中存在容量再生、局部波动及噪声干扰等，导致剩余使用寿命（remaining useful life，RUL）预测精度下降问题，本研究提出一种基于健康特征增强与时间卷积网络（temporal convolutional network，TCN）-自适应稀疏自注意力（adaptive sparse self-attention，ASSA）的锂离子电池RUL预测方法。首先，基于充电阶段增量容量曲线，采用萨维茨基-戈莱滤波对原始曲线进行平滑增强，并提取峰值、峰值对应电压及特定电压区间包络面积等特征；同时结合等间隔充电时间和循环次数，构建多维健康特征集合，以提升对电池退化状态的表征能力。其次，构建融合TCN-ASSA的预测模型，利用TCN捕捉容量退化过程中的长期时序依赖关系，借助ASSA突出关键退化信息、抑制无关扰动和异常波动影响，从而提高RUL预测精度与模型鲁棒性。最后，基于Oxford和NASA锂离子电池数据集进行实验验证。在Oxford数据集上，TCN-ASSA的均方根误差（root mean square error，RMSE）为2.2726，平均绝对百分比误差（mean absolute percentage error，MAPE）为0.3634。NASA数据集的RMSE低至0.00734，MAPE低至0.00486。所提方法在消融实验、对比实验和跨数据集泛化实验中均取得了较优表现。表明该方法能够更准确地跟踪电池容量衰退趋势，具有较好的预测精度、鲁棒性和跨数据集适应性，可为锂离子电池健康管理与安全预警提供有效支持。
+
+作者：王馨璐、高治军、郭喜峰、宁一、刘毅杨 | DOI：10.19799/j.cnki.2095-4239.2026.0345 | 在线日期：2026-12-22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>王馨璐</dc:creator>
+<category>10.19799/j.cnki.2095-4239.2026.0345</category>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0866/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0866/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0910/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0910/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0926/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0926/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0674/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0674/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0906/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0762/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0762/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0884/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0731/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0731/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0909/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0638/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0638/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0873/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0559/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0559/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0791/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0626/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0626/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0774/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0618/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0618/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0532/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0589/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0589/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0654/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0581/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0581/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0887/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0563/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0563/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0491/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0617/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0617/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0373/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0649/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0649/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 <item>
 <title>（无标题）</title>
-<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</link>
-<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0584/</guid>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0567/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0567/</guid>
 <description></description>
-<pubDate>Sat, 26 Dec 2026 16:18:16 +0800</pubDate>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0658/</link>
+<guid isPermaLink="true">https://www.energystorage-journal.com/zh/article/doi/10.19799/j.cnki.2095-4239.2026.0658/</guid>
+<description></description>
+<pubDate>Sun, 27 Dec 2026 16:24:23 +0800</pubDate>
 </item>
 </channel>
 </rss>
