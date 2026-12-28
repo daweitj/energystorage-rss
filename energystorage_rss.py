@@ -96,7 +96,10 @@ def parse_article(url):
             break
         except Exception:
             pass
-    return dict(title=(title or "").strip() or "（无标题）", link=url, doi=doi,
+    if not title.strip():
+        # 站点对新文章先放进 sitemap、页面还是 JS 空壳，抓不到任何元信息；返回 None 由上层丢弃
+        return None
+    return dict(title=title.strip(), link=url, doi=doi,
                 desc=desc.strip(), authors=authors, online=online, dt=dt,
                 vol=vol, issue=iss, pages=pages)
 
@@ -119,7 +122,7 @@ def build(items, out="feed.xml", limit=30, self_url=""):
     if self_url:
         buf.append(f'<atom:link href="{escape(self_url)}" rel="self" type="application/rss+xml" />')
     for it in items[:limit]:
-        dt = it["dt"] or now
+        dt = it["dt"]  # 没有真实在线日期时不伪造当前时间，避免空条目被阅读器顶到最新
         info = []
         if it["authors"]:
             info.append("作者：" + "、".join(it["authors"][:8]) + ("等" if len(it["authors"]) > 8 else ""))
@@ -131,9 +134,10 @@ def build(items, out="feed.xml", limit=30, self_url=""):
         buf += ["<item>",
                 f"<title>{escape(it['title'])}</title>",
                 f"<link>{escape(it['link'])}</link>",
-                f"<guid isPermaLink=\"true\">{escape(it['link'])}</guid>",
-                f"<description>{body}</description>",
-                f"<pubDate>{dt.strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"]
+                f'<guid isPermaLink="true">{escape(it["link"])}</guid>',
+                f"<description>{body}</description>"]
+        if dt:
+            buf.append(f"<pubDate>{dt.strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>")
         if it["authors"]:
             buf.append(f"<dc:creator>{escape(it['authors'][0])}</dc:creator>")
         if it["doi"]:
@@ -149,12 +153,27 @@ if __name__ == "__main__":
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 25
     arts = collect_articles()
     print(f"sitemap 中中文文章 URL 共 {len(arts)} 条，开始抓取前 {limit} 篇元信息…", file=sys.stderr)
-    items = []
-    for u, _ in arts[:limit]:
+    items, tried = [], 0
+    # sitemap 里的新文章页面可能还是 JS 空壳（抓不到标题/摘要），跳过它们继续往后补，直到凑够 limit 条
+    for u, _ in arts:
+        if len(items) >= limit or tried >= limit * 4:
+            break
+        tried += 1
+        if tried > 1:
+            time.sleep(1.2)      # 节流：连续快速请求会被站点降级成 JS 空壳页
         try:
-            items.append(parse_article(u))
+            it = parse_article(u)
         except Exception as e:
             print("跳过", u, e, file=sys.stderr)
+            continue
+        if not it or not (it["title"] or "").strip() or it["title"] == "（无标题）":
+            print("跳过空页", u, file=sys.stderr)
+            continue
+        items.append(it)
     # 按在线日期重排（sitemap lastmod 有时批量刷新，不代表真实发布时间）
     items.sort(key=lambda x: (x["dt"] or datetime.min.replace(tzinfo=CST)), reverse=True)
+    if len(items) < 5:
+        # 站点整体异常（大面积空壳/限流）时宁可失败也不覆盖已有 feed
+        print(f"有效条目仅 {len(items)} 条，低于下限 5，放弃写入 feed.xml", file=sys.stderr)
+        sys.exit(1)
     print(build(items, "feed.xml", limit=limit), "已生成，条目数", len(items), file=sys.stderr)

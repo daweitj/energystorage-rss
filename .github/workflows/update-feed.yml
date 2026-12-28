@@ -1,10 +1,16 @@
 name: Update RSS feed
 
+# 推这三个文件时立即重建一次（改脚本/工作流后不用等到次日 10:00）
 on:
   schedule:
     # 每天 UTC 02:00（北京时间 10:00）跑一次；GitHub 定时任务高峰期可能延迟十几分钟到半小时
     - cron: "0 2 * * *"
   workflow_dispatch:   # 支持在 Actions 页面手动点 "Run workflow"
+  push:
+    branches: [main]
+    paths:
+      - "energystorage_rss.py"
+      - ".github/workflows/update-feed.yml"
 
 permissions:
   contents: write      # 允许 Action 把新的 feed.xml 提交回仓库
@@ -31,6 +37,8 @@ jobs:
           t = ET.parse("feed.xml")
           items = t.getroot().findall(".//item")
           assert len(items) >= 5, f"条目过少：{len(items)}"
+          bad = [i for i in items if "无标题" in (i.findtext("title") or "")]
+          assert not bad, f"存在占位条目：{len(bad)}"
           print(f"feed 校验通过，条目数 {len(items)}，最新标题：{items[0].findtext('title')}")
           PY
 
